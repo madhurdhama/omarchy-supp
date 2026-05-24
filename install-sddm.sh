@@ -1,5 +1,4 @@
 #!/bin/bash
-set -euo pipefail
 
 THEME_NAME="pixie"
 THEME_REPO="https://github.com/xCaptaiN09/pixie-sddm.git"

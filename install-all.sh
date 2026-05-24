@@ -1,9 +1,11 @@
 #!/bin/bash
 
+set -e
+
 # Install all packages in order
 ./install-packages.sh
-./install-dotfiles.sh
 ./omarchy-setup.sh
+./install-dotfiles.sh
 
 # Disable autologin and change sddm theme
 # Run with ./install-all.sh sddm
